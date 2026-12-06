@@ -5237,7 +5237,6 @@ dependencies = [
  "node-semver",
  "num_cpus",
  "pipe-trait",
- "proptest",
  "split-first-char",
 ]
 
