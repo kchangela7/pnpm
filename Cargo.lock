@@ -4967,6 +4967,15 @@ name = "pnpm-catalogs-types"
 version = "0.0.1"
 
 [[package]]
+name = "pnpm-checkable-integrity"
+version = "0.0.1"
+dependencies = [
+ "creusot-std",
+ "pnpm-creusot-models",
+ "ssri",
+]
+
+[[package]]
 name = "pnpm-cli"
 version = "0.0.1"
 dependencies = [
@@ -5005,6 +5014,7 @@ dependencies = [
  "pnpm-catalogs-protocol-parser",
  "pnpm-catalogs-resolver",
  "pnpm-catalogs-types",
+ "pnpm-checkable-integrity",
  "pnpm-cmd-shim",
  "pnpm-config",
  "pnpm-config-parse-overrides",
@@ -5242,6 +5252,7 @@ dependencies = [
  "pipe-trait",
  "proptest",
  "split-first-char",
+ "ssri",
 ]
 
 [[package]]
@@ -5379,6 +5390,7 @@ dependencies = [
  "pathdiff",
  "pipe-trait",
  "pnpm-catalogs-protocol-parser",
+ "pnpm-checkable-integrity",
  "pnpm-cmd-shim",
  "pnpm-config",
  "pnpm-deps-path",
@@ -5613,6 +5625,7 @@ dependencies = [
  "futures-util",
  "miette 7.6.0",
  "node-semver",
+ "pnpm-checkable-integrity",
  "pnpm-config",
  "pnpm-diagnostics",
  "pnpm-fs",
@@ -6040,6 +6053,7 @@ dependencies = [
  "itertools 0.15.0",
  "os_display",
  "pipe-trait",
+ "pnpm-checkable-integrity",
  "pnpm-fs",
  "pnpm-lockfile",
  "pnpm-registry-mock",
@@ -6086,6 +6100,7 @@ dependencies = [
  "node-semver",
  "pipe-trait",
  "pnpm-catalogs-types",
+ "pnpm-checkable-integrity",
  "pnpm-crypto-hash",
  "pnpm-deps-path",
  "pnpm-diagnostics",
@@ -6190,6 +6205,7 @@ dependencies = [
  "node-semver",
  "pipe-trait",
  "pnpm-catalogs-types",
+ "pnpm-checkable-integrity",
  "pnpm-lockfile",
  "pnpm-lockfile-verification",
  "pnpm-network",
@@ -6361,6 +6377,7 @@ dependencies = [
  "miette 7.6.0",
  "pathdiff",
  "pnpm-catalogs-types",
+ "pnpm-checkable-integrity",
  "pnpm-cmd-shim",
  "pnpm-config",
  "pnpm-executor",
@@ -6438,6 +6455,7 @@ dependencies = [
  "pnpm-catalogs-protocol-parser",
  "pnpm-catalogs-resolver",
  "pnpm-catalogs-types",
+ "pnpm-checkable-integrity",
  "pnpm-cmd-shim",
  "pnpm-config",
  "pnpm-config-parse-overrides",
@@ -6708,6 +6726,7 @@ dependencies = [
  "mockito",
  "pep440_rs",
  "pep508_rs",
+ "pnpm-checkable-integrity",
  "pnpm-config",
  "pnpm-crypto-hash",
  "pnpm-crypto-shasums-file",
@@ -6748,6 +6767,7 @@ dependencies = [
  "pep440_rs",
  "pep508_rs",
  "percent-encoding",
+ "pnpm-checkable-integrity",
  "pnpm-crypto-hash",
  "pubgrub",
  "serde",
@@ -6917,6 +6937,7 @@ dependencies = [
  "pipe-trait",
  "pnpm-catalogs-resolver",
  "pnpm-catalogs-types",
+ "pnpm-checkable-integrity",
  "pnpm-deps-path",
  "pnpm-fs",
  "pnpm-hooks",
@@ -7111,6 +7132,7 @@ dependencies = [
  "flate2",
  "miette 7.6.0",
  "mockito",
+ "pnpm-checkable-integrity",
  "pnpm-config",
  "pnpm-crypto-shasums-file",
  "pnpm-detect-libc",
@@ -7245,6 +7267,7 @@ dependencies = [
  "mockito",
  "num_cpus",
  "pipe-trait",
+ "pnpm-checkable-integrity",
  "pnpm-diagnostics",
  "pnpm-fs",
  "pnpm-http",
@@ -7649,6 +7672,7 @@ dependencies = [
  "pipe-trait",
  "pnpm-cargo-resolver",
  "pnpm-catalogs-types",
+ "pnpm-checkable-integrity",
  "pnpm-config",
  "pnpm-config-dir",
  "pnpm-crypto-hash",
@@ -8048,6 +8072,7 @@ dependencies = [
  "node-semver",
  "object_store",
  "percent-encoding",
+ "pnpm-checkable-integrity",
  "pnpm-crypto-hash",
  "pnpm-network",
  "pnpm-package-manifest",
@@ -8079,6 +8104,7 @@ dependencies = [
  "futures-util",
  "jiff 1.1.0",
  "mockito",
+ "pnpm-checkable-integrity",
  "pnpm-lockfile",
  "pnpm-network",
  "pnpm-package-manifest",

@@ -266,14 +266,14 @@ impl<Reporter: self::Reporter + 'static> PrefetchingResolver<Reporter> {
         // behaviour without adding a divergence.
         let Some(name_ver) = result.package.name_ver.as_ref() else { return };
 
-        if !self.claim_download(package_url, &integrity, revision_addressed) {
+        if !self.claim_download(package_url, integrity.integrity(), revision_addressed) {
             return;
         }
 
         let package_id = format!("{}@{}", name_ver.name, name_ver.suffix);
         let integrity_kind: pnpm_tarball::IntegrityKind =
             result.resolution.integrity_target(self.ctx.config.lockfile_integrity_target).into();
-        let package_url = package_url.to_string();
+        let (package_url, integrity) = (package_url.to_string(), integrity.into_owned());
         let dist_stats = (
             manifest_unpacked_size(result.package.manifest.as_deref()),
             manifest_file_count(result.package.manifest.as_deref()),
@@ -290,7 +290,7 @@ impl<Reporter: self::Reporter + 'static> PrefetchingResolver<Reporter> {
             let download = ctx.tarball_download(
                 &package_url,
                 &package_id,
-                (Some(&integrity), integrity_kind),
+                (Some(integrity.as_checkable()), integrity_kind),
                 dist_stats.0,
                 dist_stats.1,
             );
@@ -404,7 +404,7 @@ impl OwnedFetchCtx {
         package_url: &'a str,
         package_id: &'a str,
         (package_integrity, integrity_kind): (
-            Option<&'a ssri::Integrity>,
+            Option<pnpm_checkable_integrity::CheckableIntegrity<'a>>,
             pnpm_tarball::IntegrityKind,
         ),
         package_unpacked_size: Option<usize>,
